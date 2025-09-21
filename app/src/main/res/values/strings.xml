@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">The Eye</string>
+    <string name="camera_permission_required">Izin kamera diperlukan untuk menggunakan aplikasi ini</string>
+    <string name="camera_ready">Kamera siap digunakan</string>
+</resources>
